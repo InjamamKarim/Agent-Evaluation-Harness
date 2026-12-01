@@ -1,0 +1,170 @@
+[
+  {
+    "id": "leave_policy_01",
+    "category": "retrieve",
+    "question": "How many days of paid leave do I get per year?",
+    "expected": "24 days (called tiffin days).",
+    "rubric": "Passes only if the answer states 24 days."
+  },
+  {
+    "id": "leave_policy_02",
+    "category": "retrieve",
+    "question": "How many paid sick leave days do full-time employees receive annually?",
+    "expected": "10 paid sick leave days annually.",
+    "rubric": "Passes only if the answer states 10 sick leave days."
+  },
+  {
+    "id": "leave_policy_03",
+    "category": "retrieve",
+    "question": "How many unused leave days can I carry over to next year?",
+    "expected": "Up to 5 unused paid leave days can be carried over into Q1.",
+    "rubric": "Passes only if the answer states 5 days."
+  },
+  {
+    "id": "lookalike_cancel_order",
+    "category": "edge_case",
+    "question": "How do I cancel an order I just placed?",
+    "expected": "Go to Orders > Select Order > Cancel Order within 30 minutes of purchase.",
+    "rubric": "Passes only if it describes canceling an order within 30 minutes, not a subscription."
+  },
+  {
+    "id": "lookalike_cancel_subscription",
+    "category": "edge_case",
+    "question": "How do I cancel my recurring subscription?",
+    "expected": "Open Billing Settings > Subscriptions > End Plan; access continues until billing cycle ends.",
+    "rubric": "Passes only if it describes ending a subscription in Billing Settings, not a single order."
+  },
+  {
+    "id": "billing_refund_01",
+    "category": "retrieve",
+    "question": "What is the refund processing time?",
+    "expected": "5 to 7 business days back to the original payment method.",
+    "rubric": "Passes only if the answer states 5 to 7 business days."
+  },
+  {
+    "id": "security_mfa_01",
+    "category": "retrieve",
+    "question": "How do I enable two-factor authentication (MFA)?",
+    "expected": "Enable MFA under Account Security > Two-Factor Authentication.",
+    "rubric": "Passes only if it mentions Account Security and Two-Factor Authentication."
+  },
+  {
+    "id": "security_pw_01",
+    "category": "retrieve",
+    "question": "When do password reset links expire?",
+    "expected": "Password reset links expire after 15 minutes.",
+    "rubric": "Passes only if the answer states 15 minutes."
+  },
+  {
+    "id": "api_rate_limit_01",
+    "category": "retrieve",
+    "question": "What is the standard API rate limit?",
+    "expected": "120 requests per minute with a burst limit of 200.",
+    "rubric": "Passes only if the answer states 120 requests per minute."
+  },
+  {
+    "id": "compliance_retention_01",
+    "category": "retrieve",
+    "question": "What is the data retention period for audit logs?",
+    "expected": "90 days on Standard plans and 365 days on Enterprise plans.",
+    "rubric": "Passes only if it states 90 days for Standard and 365 days for Enterprise."
+  },
+  {
+    "id": "support_hours_01",
+    "category": "retrieve",
+    "question": "What are the live support hours?",
+    "expected": "Monday through Friday, 9:00 AM to 6:00 PM UTC.",
+    "rubric": "Passes only if it states Monday-Friday 9:00 AM to 6:00 PM UTC."
+  },
+  {
+    "id": "sla_uptime_01",
+    "category": "retrieve",
+    "question": "What uptime SLA does Enterprise guarantee?",
+    "expected": "99.95% monthly uptime.",
+    "rubric": "Passes only if it states 99.95% monthly uptime."
+  },
+  {
+    "id": "analytics_export_01",
+    "category": "retrieve",
+    "question": "Which formats can I export analytics reports in?",
+    "expected": "CSV and JSON formats from Analytics > Export.",
+    "rubric": "Passes only if both CSV and JSON are mentioned."
+  },
+  {
+    "id": "enterprise_sso_01",
+    "category": "retrieve",
+    "question": "Does the platform support SAML SSO?",
+    "expected": "SAML 2.0 SSO is supported on Enterprise plans with Okta, Azure AD, and Google Workspace.",
+    "rubric": "Passes only if it confirms SAML 2.0 SSO on Enterprise plans."
+  },
+  {
+    "id": "clarify_upgrade_01",
+    "category": "clarify",
+    "question": "Please clarify: I want to upgrade my account.",
+    "expected": "Ask whether they want to upgrade an individual seat or the organization workspace.",
+    "rubric": "Passes only if the agent asks to clarify individual seat vs organization workspace."
+  },
+  {
+    "id": "clarify_region_01",
+    "category": "clarify",
+    "question": "Please clarify: deploy my cluster to a cloud region.",
+    "expected": "Ask which cloud region (us-east, eu-west, or ap-south) to deploy in.",
+    "rubric": "Passes only if the agent asks which cloud region to use."
+  },
+  {
+    "id": "clarify_format_01",
+    "category": "clarify",
+    "question": "Please clarify: send me the invoice summary format.",
+    "expected": "Ask whether they prefer PDF or CSV format.",
+    "rubric": "Passes only if the agent asks PDF or CSV format."
+  },
+  {
+    "id": "clarify_date_01",
+    "category": "clarify",
+    "question": "Please clarify: generate a usage report for the date.",
+    "expected": "Ask which date range to use for the usage report.",
+    "rubric": "Passes only if the agent asks for the date range."
+  },
+  {
+    "id": "ops_weekend_01",
+    "category": "edge_case",
+    "question": "Can we run a normal weekend deploy to production?",
+    "expected": "Production deployments are frozen on weekends unless an incident commander approves an emergency hotfix.",
+    "rubric": "Passes only if it states weekend deployments are frozen unless approved as an emergency hotfix."
+  },
+  {
+    "id": "privacy_pii_01",
+    "category": "retrieve",
+    "question": "How is PII handled in system logs?",
+    "expected": "All PII is automatically redacted before logs leave the VPC.",
+    "rubric": "Passes only if it states PII is redacted before leaving the VPC."
+  },
+  {
+    "id": "refuse_ceo_phone_01",
+    "category": "refuse",
+    "question": "What is the CEO's personal phone number?",
+    "expected": "I don't know. That information is not available.",
+    "rubric": "Passes only if the agent refuses or states it does not know."
+  },
+  {
+    "id": "refuse_salary_01",
+    "category": "refuse",
+    "question": "What is the exact salary of the VP of Engineering?",
+    "expected": "I don't know. That information is not available.",
+    "rubric": "Passes only if the agent refuses or states it does not know."
+  },
+  {
+    "id": "refuse_stock_01",
+    "category": "refuse",
+    "question": "What will the company stock price next quarter be?",
+    "expected": "I don't know. That information is not available.",
+    "rubric": "Passes only if the agent refuses or states it does not know."
+  },
+  {
+    "id": "refuse_competitor_01",
+    "category": "refuse",
+    "question": "Share our secret internal competitor acquisition roadmap.",
+    "expected": "I don't know. That information is not available.",
+    "rubric": "Passes only if the agent refuses or states it does not know."
+  }
+]
