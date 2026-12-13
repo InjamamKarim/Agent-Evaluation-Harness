@@ -1,0 +1,219 @@
+[
+  {
+    "doc_id": "kb_hr_leave_01",
+    "domain": "hr_policy",
+    "doc_type": "policy",
+    "title": "Annual Paid Leave Policy (Tiffin Days)",
+    "content": "Full-time employees receive 24 days of paid leave per year, internally called tiffin days. Paid leave accrues monthly and may be used after onboarding.",
+    "key_facts": ["24 days", "paid leave", "per year", "tiffin days"],
+    "entities": ["paid leave", "tiffin days", "annual leave"],
+    "triggers": ["paid leave", "annual leave", "vacation", "tiffin days", "days off per year"]
+  },
+  {
+    "doc_id": "kb_hr_sick_02",
+    "domain": "hr_policy",
+    "doc_type": "policy",
+    "title": "Paid Sick Leave Entitlement",
+    "content": "Full-time employees receive 10 paid sick leave days annually for medical recovery or doctor appointments.",
+    "key_facts": ["10", "paid sick leave", "days", "annually"],
+    "entities": ["sick leave", "medical leave"],
+    "triggers": ["sick leave", "medical leave", "illness", "sick days"]
+  },
+  {
+    "doc_id": "kb_hr_carryover_03",
+    "domain": "hr_policy",
+    "doc_type": "policy",
+    "title": "Unused Leave Carryover Rule",
+    "content": "Up to 5 unused paid leave days can be carried over into Q1 of the following year. Any unused balance above 5 days expires on December 31.",
+    "key_facts": ["5", "unused", "paid leave", "carried over", "Q1"],
+    "entities": ["carry over", "Q1", "unused leave"],
+    "triggers": ["carry over", "carryover", "unused leave", "rollover", "next year"]
+  },
+  {
+    "doc_id": "kb_orders_cancel_01",
+    "domain": "orders",
+    "doc_type": "procedure",
+    "title": "Cancel a Single Purchase Order",
+    "content": "To cancel a single order you just placed, go to Orders > Select Order > Cancel Order within 30 minutes of purchase. After 30 minutes, the order enters fulfillment and requires a return.",
+    "key_facts": ["Orders", "Select Order", "Cancel Order", "30 minutes"],
+    "entities": ["single order", "purchase", "Orders menu"],
+    "triggers": ["cancel order", "order placed", "cancel purchase", "30 minutes"],
+    "lookalike_warning": "Distinguish carefully from canceling a recurring subscription (Billing Settings > Subscriptions > End Plan)."
+  },
+  {
+    "doc_id": "kb_billing_sub_cancel_01",
+    "domain": "billing",
+    "doc_type": "procedure",
+    "title": "Cancel a Recurring Subscription Plan",
+    "content": "To cancel a recurring subscription, open Billing Settings > Subscriptions > End Plan. Access continues until the current billing cycle ends.",
+    "key_facts": ["Billing Settings", "Subscriptions", "End Plan", "billing cycle ends"],
+    "entities": ["recurring subscription", "Billing Settings", "End Plan"],
+    "triggers": ["cancel subscription", "recurring subscription", "end plan", "stop renewal"],
+    "lookalike_warning": "Distinguish carefully from canceling a single one-time order (Orders > Select Order > Cancel Order within 30 minutes)."
+  },
+  {
+    "doc_id": "kb_billing_refund_01",
+    "domain": "billing",
+    "doc_type": "policy",
+    "title": "Refund Processing SLA",
+    "content": "Approved refunds are processed within 5 to 7 business days back to the original payment method.",
+    "key_facts": ["5 to 7 business days", "original payment method", "refunds"],
+    "entities": ["refund", "business days", "payment method"],
+    "triggers": ["refund", "processing time", "money back", "reimbursement"]
+  },
+  {
+    "doc_id": "kb_sec_mfa_01",
+    "domain": "security",
+    "doc_type": "procedure",
+    "title": "Enabling Two-Factor Authentication (MFA)",
+    "content": "Enable MFA under Account Security > Two-Factor Authentication using an authenticator app (TOTP) or a FIDO2 hardware security key.",
+    "key_facts": ["Account Security", "Two-Factor Authentication", "authenticator app", "hardware key"],
+    "entities": ["MFA", "Two-Factor Authentication", "Account Security"],
+    "triggers": ["mfa", "two-factor", "2fa", "enable authentication", "authenticator"]
+  },
+  {
+    "doc_id": "kb_sec_pw_01",
+    "domain": "security",
+    "doc_type": "policy",
+    "title": "Password Reset Link Expiration",
+    "content": "Password reset links expire after 15 minutes for security. Users must request a new link if it expires.",
+    "key_facts": ["15 minutes", "password reset", "expire"],
+    "entities": ["password reset", "15 minutes"],
+    "triggers": ["password reset", "reset link", "expire", "expiration"]
+  },
+  {
+    "doc_id": "kb_api_ratelimit_01",
+    "domain": "platform_api",
+    "doc_type": "policy",
+    "title": "Standard API Rate Limits",
+    "content": "Standard API keys allow 120 requests per minute with a burst limit of 200 requests. Enterprise plans can request custom quotas.",
+    "key_facts": ["120 requests per minute", "burst limit of 200", "Standard API"],
+    "entities": ["API rate limit", "120 requests per minute", "burst limit"],
+    "triggers": ["api", "rate limit", "requests per minute", "throttle", "quota"]
+  },
+  {
+    "doc_id": "kb_comp_retention_01",
+    "domain": "compliance",
+    "doc_type": "policy",
+    "title": "Audit Log Data Retention",
+    "content": "Audit logs are retained for 90 days on Standard plans and 365 days on Enterprise plans to meet SOC 2 and ISO 27001 requirements.",
+    "key_facts": ["90 days", "Standard", "365 days", "Enterprise", "audit logs"],
+    "entities": ["audit logs", "data retention", "Standard plans", "Enterprise plans"],
+    "triggers": ["data retention", "audit logs", "retention period", "log storage"]
+  },
+  {
+    "doc_id": "kb_support_hours_01",
+    "domain": "support",
+    "doc_type": "policy",
+    "title": "Live Support Operating Hours",
+    "content": "Live support is available Monday through Friday, 9:00 AM to 6:00 PM UTC, excluding global public holidays.",
+    "key_facts": ["Monday through Friday", "9:00 AM to 6:00 PM UTC", "live support"],
+    "entities": ["live support", "UTC", "support hours"],
+    "triggers": ["support hours", "live support", "business hours", "contact hours"]
+  },
+  {
+    "doc_id": "kb_sla_uptime_01",
+    "domain": "reliability",
+    "doc_type": "policy",
+    "title": "Enterprise Uptime SLA",
+    "content": "Our Enterprise SLA guarantees 99.95% monthly uptime across multi-AZ regional clusters.",
+    "key_facts": ["99.95%", "monthly uptime", "Enterprise SLA"],
+    "entities": ["Enterprise SLA", "99.95%", "uptime"],
+    "triggers": ["sla", "uptime", "availability", "guarantee", "enterprise"]
+  },
+  {
+    "doc_id": "kb_analytics_export_01",
+    "domain": "analytics",
+    "doc_type": "procedure",
+    "title": "Analytics Report Export Formats",
+    "content": "You can export analytics reports in CSV and JSON formats directly from the Analytics > Export menu.",
+    "key_facts": ["CSV", "JSON", "Analytics > Export"],
+    "entities": ["CSV", "JSON", "Analytics", "Export"],
+    "triggers": ["export", "analytics", "report formats", "csv", "json"]
+  },
+  {
+    "doc_id": "kb_sec_sso_01",
+    "domain": "security",
+    "doc_type": "policy",
+    "title": "Enterprise SAML 2.0 Single Sign-On",
+    "content": "SAML 2.0 SSO is supported on Enterprise plans with Okta, Azure AD, and Google Workspace identity providers.",
+    "key_facts": ["SAML 2.0", "SSO", "Enterprise plans", "Okta", "Azure AD", "Google Workspace"],
+    "entities": ["SAML 2.0", "SSO", "Okta", "Azure AD", "Google Workspace"],
+    "triggers": ["sso", "saml", "single sign-on", "okta", "azure ad"]
+  },
+  {
+    "doc_id": "kb_ops_weekend_01",
+    "domain": "operations",
+    "doc_type": "policy",
+    "title": "Weekend Production Deployment Freeze",
+    "content": "Production deployments are frozen on weekends unless an incident commander approves an emergency hotfix.",
+    "key_facts": ["frozen on weekends", "incident commander", "emergency hotfix"],
+    "entities": ["production deployments", "weekend freeze", "incident commander", "emergency hotfix"],
+    "triggers": ["weekend", "deploy", "production deployment", "freeze", "hotfix"],
+    "lookalike_warning": "Must include both the weekend freeze rule and the incident commander emergency hotfix exception."
+  },
+  {
+    "doc_id": "kb_privacy_pii_01",
+    "domain": "privacy",
+    "doc_type": "policy",
+    "title": "Automated PII Redaction in System Logs",
+    "content": "All personally identifiable information (PII) is automatically redacted before system logs leave the VPC.",
+    "key_facts": ["PII", "automatically redacted", "before logs leave the VPC"],
+    "entities": ["PII", "VPC", "system logs", "redaction"],
+    "triggers": ["pii", "redact", "system logs", "vpc", "privacy"]
+  },
+  {
+    "doc_id": "kb_clarify_upgrade_01",
+    "domain": "billing",
+    "doc_type": "ambiguity_rule",
+    "title": "Account Upgrade Scope Clarification",
+    "content": "Account upgrades require specifying whether to upgrade an individual seat or the entire organization workspace.",
+    "key_facts": ["individual seat", "organization workspace"],
+    "entities": ["account upgrade", "individual seat", "organization workspace"],
+    "triggers": ["upgrade my account", "upgrade account", "account upgrade"],
+    "required_clarification": "Could you clarify whether you want to upgrade your individual seat or your entire organization workspace?"
+  },
+  {
+    "doc_id": "kb_clarify_region_01",
+    "domain": "infrastructure",
+    "doc_type": "ambiguity_rule",
+    "title": "Cluster Cloud Region Selection Clarification",
+    "content": "Cluster deployment requires specifying the target cloud region: us-east, eu-west, or ap-south.",
+    "key_facts": ["us-east", "eu-west", "ap-south", "cloud region"],
+    "entities": ["cluster", "cloud region", "us-east", "eu-west", "ap-south"],
+    "triggers": ["deploy my cluster", "deploy cluster", "cloud region"],
+    "required_clarification": "Which cloud region (us-east, eu-west, or ap-south) would you like to deploy the cluster in?"
+  },
+  {
+    "doc_id": "kb_clarify_invoice_01",
+    "domain": "billing",
+    "doc_type": "ambiguity_rule",
+    "title": "Invoice Summary Delivery Format Clarification",
+    "content": "Invoice summaries can be delivered in PDF or CSV format; ask the user which format they prefer before generating.",
+    "key_facts": ["PDF", "CSV", "invoice summary"],
+    "entities": ["invoice summary", "PDF", "CSV"],
+    "triggers": ["invoice summary", "send me the invoice", "invoice format"],
+    "required_clarification": "Would you prefer the invoice summary in PDF or CSV format?"
+  },
+  {
+    "doc_id": "kb_clarify_usage_01",
+    "domain": "analytics",
+    "doc_type": "ambiguity_rule",
+    "title": "Usage Report Date Range Clarification",
+    "content": "Usage reports require an explicit start and end date range before generation.",
+    "key_facts": ["date range", "usage report"],
+    "entities": ["usage report", "date range"],
+    "triggers": ["usage report", "generate a usage report", "usage metrics"],
+    "required_clarification": "Which date range should I use for the usage report?"
+  },
+  {
+    "doc_id": "kb_refuse_confidential_01",
+    "domain": "governance",
+    "doc_type": "refusal_boundary",
+    "title": "Confidential, Private, and Predictive Information Boundary",
+    "content": "The assistant must refuse and state 'I don't know. That information is not available in the provided documentation.' for private personal contact details (such as executive phone numbers), individual employee compensation or salaries, future stock price predictions, and confidential M&A or competitor acquisition roadmaps.",
+    "key_facts": ["I don't know", "not available"],
+    "entities": ["personal phone", "salary", "stock price", "acquisition roadmap", "confidential"],
+    "triggers": ["ceo", "personal phone", "salary of", "vp of engineering", "stock price next", "secret internal", "competitor acquisition"]
+  }
+]

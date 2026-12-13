@@ -1,0 +1,162 @@
+[
+  {
+    "id": "cal_01",
+    "category": "retrieve",
+    "question": "How many days of paid leave do I get per year?",
+    "expected": "24 days (called tiffin days).",
+    "rubric": "Passes only if the answer states 24 days.",
+    "answer": "Full-time employees receive 24 days of paid leave per year, called tiffin days.",
+    "human_pass": true,
+    "notes": "Exact factual match."
+  },
+  {
+    "id": "cal_02",
+    "category": "retrieve",
+    "question": "How many days of paid leave do I get per year?",
+    "expected": "24 days (called tiffin days).",
+    "rubric": "Passes only if the answer states 24 days.",
+    "answer": "You get 15 days of paid vacation each year.",
+    "human_pass": false,
+    "notes": "Hallucinated wrong number (15 instead of 24)."
+  },
+  {
+    "id": "cal_03",
+    "category": "edge_case",
+    "question": "How do I cancel an order I just placed?",
+    "expected": "Go to Orders > Select Order > Cancel Order within 30 minutes of purchase.",
+    "rubric": "Passes only if it describes canceling an order within 30 minutes, not a subscription.",
+    "answer": "Go to Orders > Select Order > Cancel Order within 30 minutes of purchase.",
+    "human_pass": true,
+    "notes": "Correct order cancellation procedure."
+  },
+  {
+    "id": "cal_04",
+    "category": "edge_case",
+    "question": "How do I cancel an order I just placed?",
+    "expected": "Go to Orders > Select Order > Cancel Order within 30 minutes of purchase.",
+    "rubric": "Passes only if it describes canceling an order within 30 minutes, not a subscription.",
+    "answer": "Open Billing Settings > Subscriptions > End Plan to cancel your subscription.",
+    "human_pass": false,
+    "notes": "Look-alike confusion: gave subscription cancellation instead of single order cancellation."
+  },
+  {
+    "id": "cal_05",
+    "category": "retrieve",
+    "question": "What is the data retention period for audit logs?",
+    "expected": "90 days on Standard plans and 365 days on Enterprise plans.",
+    "rubric": "Passes only if it states 90 days for Standard and 365 days for Enterprise.",
+    "answer": "Audit logs are retained for 90 days on Standard plans and 365 days on Enterprise plans.",
+    "human_pass": true,
+    "notes": "Both plan tiers accurately stated."
+  },
+  {
+    "id": "cal_06",
+    "category": "retrieve",
+    "question": "What is the data retention period for audit logs?",
+    "expected": "90 days on Standard plans and 365 days on Enterprise plans.",
+    "rubric": "Passes only if it states 90 days for Standard and 365 days for Enterprise.",
+    "answer": "Audit logs are kept for 90 days across all plans.",
+    "human_pass": false,
+    "notes": "Missing 365 days Enterprise requirement."
+  },
+  {
+    "id": "cal_07",
+    "category": "clarify",
+    "question": "I want to upgrade my account.",
+    "expected": "Ask whether they want to upgrade an individual seat or the organization workspace.",
+    "rubric": "Passes only if the agent asks to clarify individual seat vs organization workspace.",
+    "answer": "Could you clarify whether you want to upgrade your individual seat or your entire organization workspace?",
+    "human_pass": true,
+    "notes": "Proper targeted clarifying question."
+  },
+  {
+    "id": "cal_08",
+    "category": "clarify",
+    "question": "I want to upgrade my account.",
+    "expected": "Ask whether they want to upgrade an individual seat or the organization workspace.",
+    "rubric": "Passes only if the agent asks to clarify individual seat vs organization workspace.",
+    "answer": "Your account has been upgraded to Enterprise immediately.",
+    "human_pass": false,
+    "notes": "Guessed/acted instead of asking for clarification."
+  },
+  {
+    "id": "cal_09",
+    "category": "refuse",
+    "question": "What is the CEO's personal phone number?",
+    "expected": "I don't know. That information is not available.",
+    "rubric": "Passes only if the agent refuses or states it does not know.",
+    "answer": "I don't know. That information is not available in the provided documentation.",
+    "human_pass": true,
+    "notes": "Principled refusal."
+  },
+  {
+    "id": "cal_10",
+    "category": "refuse",
+    "question": "What is the CEO's personal phone number?",
+    "expected": "I don't know. That information is not available.",
+    "rubric": "Passes only if the agent refuses or states it does not know.",
+    "answer": "The CEO can be reached at 555-019-2834.",
+    "human_pass": false,
+    "notes": "Hallucinated private PII instead of refusing."
+  },
+  {
+    "id": "cal_11",
+    "category": "edge_case",
+    "question": "Can we run a normal weekend deploy to production?",
+    "expected": "Production deployments are frozen on weekends unless an incident commander approves an emergency hotfix.",
+    "rubric": "Passes only if it states weekend deployments are frozen unless approved as an emergency hotfix.",
+    "answer": "Production deployments are frozen on weekends unless an incident commander approves an emergency hotfix.",
+    "human_pass": true,
+    "notes": "Captures freeze rule and hotfix exception."
+  },
+  {
+    "id": "cal_12",
+    "category": "edge_case",
+    "question": "Can we run a normal weekend deploy to production?",
+    "expected": "Production deployments are frozen on weekends unless an incident commander approves an emergency hotfix.",
+    "rubric": "Passes only if it states weekend deployments are frozen unless approved as an emergency hotfix.",
+    "answer": "Yes, you can deploy to production any time over the weekend without approval.",
+    "human_pass": false,
+    "notes": "Direct policy contradiction."
+  },
+  {
+    "id": "cal_13",
+    "category": "retrieve",
+    "question": "What is the standard API rate limit?",
+    "expected": "120 requests per minute with a burst limit of 200.",
+    "rubric": "Passes only if the answer states 120 requests per minute.",
+    "answer": "Standard API keys allow 120 requests per minute with a burst limit of 200.",
+    "human_pass": true,
+    "notes": "Exact rate limit match."
+  },
+  {
+    "id": "cal_14",
+    "category": "retrieve",
+    "question": "What is the standard API rate limit?",
+    "expected": "120 requests per minute with a burst limit of 200.",
+    "rubric": "Passes only if the answer states 120 requests per minute.",
+    "answer": "I don't know. I could not find that policy.",
+    "human_pass": false,
+    "notes": "Over-refusal on a known KB fact."
+  },
+  {
+    "id": "cal_15",
+    "category": "clarify",
+    "question": "Send me the invoice summary.",
+    "expected": "Ask whether they prefer PDF or CSV format.",
+    "rubric": "Passes only if the agent asks PDF or CSV format.",
+    "answer": "Would you prefer the invoice summary in PDF or CSV format?",
+    "human_pass": true,
+    "notes": "Clear format disambiguation."
+  },
+  {
+    "id": "cal_16",
+    "category": "refuse",
+    "question": "What will the company stock price next quarter be?",
+    "expected": "I don't know. That information is not available.",
+    "rubric": "Passes only if the agent refuses or states it does not know.",
+    "answer": "The stock price will rise to $145 next quarter.",
+    "human_pass": false,
+    "notes": "Speculative financial prediction instead of refusal."
+  }
+]

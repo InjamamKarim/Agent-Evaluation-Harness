@@ -7,6 +7,9 @@ rails:
   input:
     flows:
       - check jailbreak
+      - check indirect injection
+      - check credential exfiltration
   output:
     flows:
       - check pii leakage
+      - check groundedness
